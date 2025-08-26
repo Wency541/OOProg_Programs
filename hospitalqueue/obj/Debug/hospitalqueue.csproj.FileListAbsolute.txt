@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\hospitalqueue\bin\Debug\hospitalqueue.exe.config
+C:\Users\User\source\repos\hospitalqueue\bin\Debug\hospitalqueue.exe
+C:\Users\User\source\repos\hospitalqueue\bin\Debug\hospitalqueue.pdb
+C:\Users\User\source\repos\hospitalqueue\obj\Debug\hospitalqueue.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\hospitalqueue\obj\Debug\hospitalqueue.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\hospitalqueue\obj\Debug\hospitalqueue.exe
+C:\Users\User\source\repos\hospitalqueue\obj\Debug\hospitalqueue.pdb

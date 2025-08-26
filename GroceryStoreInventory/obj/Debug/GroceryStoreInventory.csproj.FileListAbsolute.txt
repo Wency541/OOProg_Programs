@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\GroceryStoreInventory\obj\Debug\GroceryStoreInventory.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\GroceryStoreInventory\obj\Debug\GroceryStoreInventory.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\GroceryStoreInventory\bin\Debug\GroceryStoreInventory.exe.config
+C:\Users\User\source\repos\GroceryStoreInventory\bin\Debug\GroceryStoreInventory.exe
+C:\Users\User\source\repos\GroceryStoreInventory\bin\Debug\GroceryStoreInventory.pdb
+C:\Users\User\source\repos\GroceryStoreInventory\obj\Debug\GroceryStoreInventory.exe
+C:\Users\User\source\repos\GroceryStoreInventory\obj\Debug\GroceryStoreInventory.pdb
